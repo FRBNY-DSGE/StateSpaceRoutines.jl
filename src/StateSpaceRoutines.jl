@@ -1,4 +1,3 @@
-isdefined(Base, :__precompile__) && __precompile__(false)
 
 module StateSpaceRoutines
 
